@@ -1,0 +1,36 @@
+@model GRH_Examen.ViewModels.EmployeViewModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Détails de l'employé</h1>
+
+<div>
+    <h4>EmployeViewModel</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Matricule</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Matricule)</dd>
+        <dt class="col-sm-2">Nom</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Nom)</dd>
+        <dt class="col-sm-2">Prénom</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Prenom)</dd>
+        <dt class="col-sm-2">Email</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Email)</dd>
+        <dt class="col-sm-2">Date de naissance</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.DateNaissance)</dd>
+        <dt class="col-sm-2">Genre</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Genre)</dd>
+        <dt class="col-sm-2">Département</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.DepartementNom)</dd>
+        <dt class="col-sm-2">Poste</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.PosteIntitule)</dd>
+        <dt class="col-sm-2">Statut contrat</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.ContratStatut)</dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Modifier</a> |
+    <a asp-action="Index" class="btn btn-secondary">Retour à la liste</a>
+</div>

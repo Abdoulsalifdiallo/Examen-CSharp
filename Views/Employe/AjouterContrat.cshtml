@@ -1,0 +1,63 @@
+@model GRH_Examen.Models.Contrat
+
+@{
+    ViewData["Title"] = "Ajouter un contrat";
+}
+
+<h1>Ajouter un contrat pour @ViewBag.Employe.Nom @ViewBag.Employe.Prenom</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="AjouterContrat">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="EmployeId" />
+            <div class="form-group">
+                <label asp-for="TypeContrat" class="control-label"></label>
+                <select asp-for="TypeContrat" class="form-control">
+                    <option value="CDI">CDI</option>
+                    <option value="CDD">CDD</option>
+                    <option value="Stage">Stage</option>
+                    <option value="Interim">Intérim</option>
+                </select>
+                <span asp-validation-for="TypeContrat" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DateDebut" class="control-label"></label>
+                <input asp-for="DateDebut" class="form-control" type="date" />
+                <span asp-validation-for="DateDebut" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DateFin" class="control-label"></label>
+                <input asp-for="DateFin" class="form-control" type="date" />
+                <span asp-validation-for="DateFin" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SalaireBase" class="control-label"></label>
+                <input asp-for="SalaireBase" class="form-control" />
+                <span asp-validation-for="SalaireBase" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PosteId" class="control-label"></label>
+                <select asp-for="PosteId" class="form-control" asp-items="ViewBag.Postes"></select>
+                <span asp-validation-for="PosteId" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="PeriodeEssai" /> @Html.DisplayNameFor(model => model.PeriodeEssai)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Ajouter" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Details" asp-route-id="@Model.EmployeId" class="btn btn-secondary">Retour aux détails</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

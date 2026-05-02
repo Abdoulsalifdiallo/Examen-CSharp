@@ -1,0 +1,9 @@
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.csproj.AssemblyReference.cache
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.AssemblyInfoInputs.cache
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.AssemblyInfo.cs
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.csproj.CoreCompileInputs.cache
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.RazorAssemblyInfo.cache
+C:\Users\Hp\OneDrive\Bureau\GRH_Examen\obj\Debug\net10.0\GRH_Examen.RazorAssemblyInfo.cs
